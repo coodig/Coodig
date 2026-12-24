@@ -33,10 +33,10 @@
 
 ### 🚀 Key Projects
 
-* **[Orbit](https://github.com/coodig/Orbit)** - *A custom programming language built from scratch using C++.*
-* **[Sphare-Sentinel](https://github.com/coodig/Sphare-Sentinel)** - *A comprehensive cybersecurity framework for threat detection.*
-* **[Shadreya OS](https://github.com/coodig/Shadreya-OS)** - *Personalized Linux distribution project focusing on performance.*
-* **[Sphare Connect](https://github.com/coodig/Sphare-Connect)** - *Remote desktop software implementation in C++.*
+* **[Orbit Lang](https://github.com/SphareCo/orbit_lang)** - *A custom programming language built from scratch using C++.*
+* **[IMSphare](https://github.com/coodig/im-sphare)** - *A comprehensive cybersecurity framework for threat detection.*
+* **[Sphare-Codex](https://github.com/coodig/sphare-codex)** - *Personalized Linux distribution project focusing on performance.*
+* **[Sphare-UI](https://github.com/coodig/sphare-ui)** - *Remote desktop software implementation in C++.*
 
 ---
 
