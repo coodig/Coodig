@@ -17,7 +17,7 @@
 ### 🛡️ Core Expertise
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,py,java,laravel,php,js,html,css,tailwind,mysql,git,vscode,docker,linux" />
+  <img src="https://skillicons.dev/icons?i=cpp,py,java,laravel,php,html,css,tailwind,mysql,git,vscode,linux" />
 </div>
 
 <br />
